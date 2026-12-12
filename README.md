@@ -197,6 +197,12 @@ You can also use **Monitor > Traffic** and **Monitor > Session Browser** in the 
 
 **Expected result:** public IP `100.1.1.100` successfully translates to private server IP `192.168.10.2`.
 
+### Project Screenshots
+
+All configuration and testing screenshots are available in this Google Drive folder:
+
+**[View Screenshots on Google Drive](https://drive.google.com/drive/folders/1enM7g10gRyxoRBUcLQAWj6ACQqGYi8Hu?usp=sharing)**
+
 ---
 
 ## Troubleshooting
@@ -256,8 +262,10 @@ Adjust this section to match what you upload.
 ├── DNAT_Palo_Alto_Presentation.pptx      # Project presentation
 ├── Project_Synopsis_DNAT_PaloAlto.docx   # Project synopsis
 ├── DNAT_Palo_Alto_Firewall_Project_Updated.pdf
-└── screenshots/                          # Configuration and test evidence
+└── screenshots/                          # Key configuration and test evidence
 ```
+
+The complete set of screenshots is also available on [Google Drive](https://drive.google.com/drive/folders/1enM7g10gRyxoRBUcLQAWj6ACQqGYi8Hu?usp=sharing).
 
 ---
 
